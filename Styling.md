@@ -7,4 +7,4 @@ You can adjust the Material Design Styles in **Extras > Configuration**
 storage.googleapis.com/code.getmdl.io/1.0.2/material.blue_grey-deep_orange.min.css
 ```
 
-[config styles](https://raw.githubusercontent.com/dubrod/MODX-mdl-theme/master/screenshots/mdl-styles-config.jpeg)
+(config styles)[https://raw.githubusercontent.com/dubrod/MODX-mdl-theme/master/screenshots/mdl-styles-config.jpeg]
