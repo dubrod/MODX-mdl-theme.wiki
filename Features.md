@@ -9,6 +9,8 @@ MODX Theme Features currently installed.
 
 ##Page Template
 
-> Page Body Type
+> **Page Body Type**
+>
 > 1. Hero
+>
 > 2. Listing by Parent
