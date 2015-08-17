@@ -13,10 +13,10 @@ MODX Theme Features currently installed.
 >
 > 1. Hero
 >
-> 2. Listing by Parent
+> 2. Listing by Parent (Random)
 
 > **Sidebar Body Type**
 >
 > 1. Hero
 >
-> 2. Listing by Parent
+> 2. Listing by Parent (Random)
