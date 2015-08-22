@@ -32,3 +32,7 @@ MODX Theme Features currently installed.
 > **Page Body Type**
 >
 > 1. Grid
+
+> **Blank Body Type**
+>
+> 1. List all by parent
