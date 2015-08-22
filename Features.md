@@ -24,6 +24,8 @@ MODX Theme Features currently installed.
 > 2. Listing by Parent (Random)
 >
 > 3. Listing by IDs
+>
+> 4. Featured Posts
 
 ---
 
