@@ -24,3 +24,11 @@ MODX Theme Features currently installed.
 > 2. Listing by Parent (Random)
 >
 > 3. Listing by IDs
+
+---
+
+##Listing Template
+
+> **Page Body Type**
+>
+> 1. Grid
