@@ -7,7 +7,7 @@ MODX Theme Features currently installed.
 
 ---
 
-##Page Template
+##Page Content Type
 
 > **Page Body Type**
 >
@@ -31,7 +31,7 @@ MODX Theme Features currently installed.
 
 ---
 
-##Grid Template
+##Grid Content Type
 
 > **Page Body Type**
 >
