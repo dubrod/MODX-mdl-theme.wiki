@@ -40,3 +40,17 @@ MODX Theme Features currently installed.
 > **Blank Body Type**
 >
 > 1. Grid (Material Cards) all by Parent Id
+
+---
+
+##Listing Content Type
+
+> **Page Body Type**
+>
+> 1. Listing all by Parent Id
+> 2. Listing by IDs
+
+> **Blank Body Type**
+>
+> 1. Listing all by Parent Id
+> 2. Listing by IDs
