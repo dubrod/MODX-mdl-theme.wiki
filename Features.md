@@ -13,30 +13,30 @@ MODX Theme Features currently installed.
 >
 > 1. Hero
 >
-> 2. Listing by Parent (Random)
+> 2. Grid (Material Cards) by Parent (Random)
 >
-> 3. Listing by IDs
+> 3. Grid (Material Cards) by IDs
 >
-> 4. Featured Posts
+> 4. Featured Posts (Material Card)
 
 > **Sidebar Body Type**
 >
 > 1. Hero
 >
-> 2. Listing by Parent (Random)
+> 2. Grid (Material Cards) by Parent (Random)
 >
-> 3. Listing by IDs
+> 3. Grid (Material Cards) by IDs
 >
-> 4. Featured Posts
+> 4. Featured Posts (Material Card)
 
 ---
 
-##Listing Template
+##Grid Template
 
 > **Page Body Type**
 >
-> 1. Grid
+> 1. Grid (Material Cards) all by Parent Id
 
 > **Blank Body Type**
 >
-> 1. List all by parent
+> 1. Grid (Material Cards) all by Parent Id
