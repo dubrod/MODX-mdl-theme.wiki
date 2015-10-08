@@ -54,3 +54,11 @@ MODX Theme Features currently installed.
 >
 > 1. Listing all by Parent Id
 > 2. Listing by IDs
+
+---
+
+##Contact Page
+
+> core/components/mdl-theme/elements/chunks/features/mxt.feature_contact_form_mdl.html
+
+**This will email `emailsender` under System Settings > Authentication & Security**
