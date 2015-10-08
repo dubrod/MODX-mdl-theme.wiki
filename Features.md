@@ -62,3 +62,13 @@ MODX Theme Features currently installed.
 > core/components/mdl-theme/elements/chunks/features/mxt.feature_contact_form_mdl.html
 
 **This will email `emailsender` under System Settings > Authentication & Security**
+
+---
+
+##Search Form Page
+
+> core/components/mdl-theme/elements/chunks/global/mxt.global_header_mdl.html
+
+**[[!SimpleSearchForm? &landing=`10` &tpl=`tpl_search_mdl`]]**
+
+Change `landing` - we can not yet predict or set your landing page ID
