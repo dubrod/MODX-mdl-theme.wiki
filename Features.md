@@ -4,6 +4,7 @@ MODX Theme Features currently installed.
 
 1. Left Menu renders root tree
 2. Link Attributes value == Material Icons icon name
+
    Home is "home", Style Guide is "invert_colors", Contact is "email"
 
 ---
